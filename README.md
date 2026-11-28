@@ -11,8 +11,7 @@ I help companies build and design **Internal Developer Platforms**, **Cloud arch
 My focus areas:
 
 - ☸️ **Kubernetes** — Operators, GitOps (FluxCD, Argo CD), production operations
-- 🧩 **Crossplane** — Providers, Compositions, control-plane driven platforms
-- ☁️ **Cloud & IaC** — AWS, Terraform/OpenTofu, infrastructure automation
+- ☁️ **Cloud & IaC** — AWS, Terraform/OpenTofu, Crossplane, infrastructure automation
 - 🔄 **CI/CD** — Pipeline design, DevSecOps practices
 - 🏗️ **Platform Engineering** — Internal Developer Platforms, developer experience
 
@@ -26,29 +25,14 @@ My focus areas:
 
 | Event                     | When           | Where              |
 | ------------------------- | -------------- | ------------------ |
-| Cloud Native Denmark      | November 2026  | Copenhagen 🇩🇰 — _upcoming_ |ù
-| SFSCON      | November 2026  | Bolzano 🇮🇹 — _upcoming_ |
+| Cloud Native Denmark      | November 2026  | Copenhagen 🇩🇰|
+| SFSCON      | November 2026  | Bolzano 🇮🇹  |
 | Cloud Native Days Austria | September 2026 | Vienna 🇦🇹      |
 | Cloud Native Summit       | June 2026      | Munich 🇩🇪          |
 | Cloud Native Days Italy   | May 2026       | Bologna 🇮🇹         |
 | NAVIGATE                  | March 2026     | Remote 🌐          |
 
 Full talk history and abstracts on [Sessionize](https://sessionize.com/capraroriccardo).
-
----
-
-### Recent Projects
-
-| Project                                                                          | Description                                                     |
-| -------------------------------------------------------------------------------- | --------------------------------------------------------------- |
-| [provider-arubacloud](https://github.com/ricCap/provider-arubacloud)             | (Unofficial) Crossplane provider for Aruba Cloud, built with Upjet |
-| [terraform-provider-uptrace](https://github.com/ricCap/terraform-provider-uptrace) | OpenTofu/Terraform provider for Uptrace monitoring resources    |
-| [crossplane-workshop](https://github.com/ricCap/crossplane-workshop)             | Hands-on GitOps + Crossplane workshop on vCluster sandboxes     |
-| [cncf-miro-iconpack](https://github.com/ricCap/cncf-miro-iconpack)               | Every CNCF logo as a Miro Custom Shape pack                     |
-
-Also contributing upstream to [crossplane-contrib/provider-http](https://github.com/crossplane-contrib/provider-http) — namespaced resources and the Crossplane v2 runtime upgrade.
-
----
 
 ### Let's Connect
 
